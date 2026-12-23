@@ -26,6 +26,10 @@
         }
     </style>
     <link rel="stylesheet" href="tailwind.bundle.css">
+<style id="a11y-fixes">
+/* Accessibility: text contrast of at least 4.5:1 (WCAG 2.2 AA 1.4.3) */
+html .bg-red-600{background-color:#b91c1c}
+</style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors duration-200">
 
@@ -266,7 +270,7 @@
             </div>
         </div>
 
-        <footer class="text-center mt-12 mb-8 text-slate-500 dark:text-slate-500 text-xs no-print">
+        <footer class="text-center mt-12 mb-8 text-slate-600 dark:text-slate-400 text-xs no-print">
             <p>Based on BSR, BOA, RCGP & NICE Guidelines (2024 Check). Last Review: Dec 2025.</p>
             <p class="mt-1">This tool supports, but does not replace, senior clinical judgement. <span class="font-bold text-slate-600 dark:text-slate-400">Always follow local Trust Antimicrobial Policy.</span></p>
         </footer>
